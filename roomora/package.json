@@ -1,0 +1,16 @@
+{
+  "name": "roomora",
+  "private": true,
+  "scripts": {
+    "setup": "npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently -n api,web -c teal,blue \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "db:push": "npm --prefix server run db:push",
+    "test": "npm --prefix server test",
+    "build": "npm --prefix client run build",
+    "test:ui": "npm --prefix client run test:smoke",
+    "test:flow": "npm --prefix server run test:flow"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}
