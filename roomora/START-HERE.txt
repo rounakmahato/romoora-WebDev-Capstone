@@ -1,0 +1,11 @@
+ROOMORA - QUICK START
+
+1. Install Node.js 22 LTS (https://nodejs.org) and Docker Desktop (https://docker.com).
+   Open Docker Desktop and leave it running.
+2. Windows: double-click setup.bat
+   Mac/Linux: run  ./setup.sh  in a terminal inside this folder
+3. When you see "Roomora API running", open http://localhost:5173
+
+Next time you only need:  npm run dev   (with Docker Desktop running)
+
+No Docker? Install PostgreSQL yourself, edit DATABASE_URL in server/.env, then run: node setup.mjs
